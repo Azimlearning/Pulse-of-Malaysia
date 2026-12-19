@@ -43,3 +43,10 @@ next-env.d.ts
 # project specific
 /ref/
 /.agent/
+
+# submitted slide deck, over the GitHub 100 MB limit (kept in Drive)
+/docs/Project submission document/Dang Wangi_SlideDC5*.pdf
+
+# private: organisers' contact details and an unlisted video link (kept in Drive)
+/docs/Rerfrence documents/guideline_book.pdf
+/docs/Project submission document/DangWangi_VideoDC5.pdf

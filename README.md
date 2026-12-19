@@ -1,45 +1,66 @@
-# Pulse of Malaysia
-> **Suicide Prevention & Economic Vulnerability Dashboard**
+# Pulse of Malaysia (early prototype)
 
-## Mission
-To provide data-driven insights into the relationship between economic vulnerability and suicide risk in Malaysia, enabling proactive policy interventions and resource allocation.
+> **This repo is archived work. The main project is here:**
+> **[hafizmnazman/suicide-vulnerability-dashboard](https://github.com/hafizmnazman/suicide-vulnerability-dashboard)**
+>
+> Live dashboard: <https://malaysia-suicide-dashboard.onrender.com> (free hosting, so the first load can take a couple of minutes)
 
-## Key Features
-- **Interactive Heatmap**: Visualizing state-level resilience indices across Malaysia using D3.js.
-- **What-If Policy Simulator**: Real-time simulation of economic policy impacts (unemployment, CPI, income support) on risk scores.
-- **Dynamic Policy Insights**: Automated ranking of states most vulnerable to economic shifts with prescriptive text.
-- **Premium Design System**: High-fidelity dashboard interface with micro-animations and responsive layouts.
+Pulse of Malaysia, also called Resilience Radar, was Team Dang Wangi's first prototype for UKM Data Challenge 5.0. It explored how economic stress and suicide rates overlap across Malaysia's 16 states and federal territories.
 
-## SDG Alignment
-- **SDG 3**: Good Health and Well-being — Focused on reducing mortality from non-communicable diseases and promoting mental health.
-- **SDG 8**: Decent Work and Economic Growth — Strengthening the link between stable employment, living standards, and public health.
+The team submitted a separate Python and Dash dashboard, which lives in the main repo above. This repo keeps the prototype and the planning documents.
 
-## Getting Started
+## What the prototype does
 
-First, run the development server:
+- **State map**: colours each state by a "Resilience Index" built from suicide rate, unemployment and consumer prices.
+- **What-if simulator**: sliders for unemployment, inflation and income support update the map.
+- **Insight panel**: lists the states most affected by the chosen changes.
+
+## Read the numbers with care
+
+This is a design prototype, not a source of statistics.
+
+- The index and simulator weights were chosen by hand. They were not fitted to data.
+- The 2023 state suicide counts were typed in by hand, and the Labuan and Putrajaya figures are estimates. They differ from the figures in the main repo.
+- States missing from the unemployment or price data use an average of the other states.
+- The results show overlap between indicators. They do not show cause, and they say nothing about any individual.
+
+For real figures, go to [OpenDOSM](https://open.dosm.gov.my) and the Department of Statistics Malaysia.
+
+## Run it
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open <http://localhost:3000>.
 
-## Tech Stack
-- **Frontend**: Next.js 15, React 19, TailwindCSS 4, D3.js.
-- **Data Engineering**: Python (Pandas/JSON pipeline).
-- **Standards**: UKM Data Challenge 5.0 Compliance.
+To rebuild the data file (needs Python and pandas):
 
-## Data Sources
-- Department of Statistics Malaysia (DOSM)
-- OpenDOSM
-- Ministry of Health (MOH)
+```bash
+python tools/calculate_risk_score.py
+```
 
-## Contact
-**Project Pulse of Malaysia**  
-Developed for UKM Data Challenge 5.0
+## What is in here
+
+| Folder | Contents |
+|:--|:--|
+| `src/` | The Next.js app |
+| `tools/` | Python data scripts |
+| `data/` | Input CSV files |
+| `public/data/` | The map and data file the app loads |
+| `architecture/` | Notes on the data pipeline, simulator and design |
+| `docs/` | Planning documents, competition documents, and screenshots and submission files from the final dashboard |
+
+The submitted slide deck is not included because it is larger than GitHub's 100 MB file limit. The competition guideline book and the video link are left out because they contain private details.
+
+Built with Next.js 16, React 19, CSS Modules and D3.
+
+## Goals
+
+- **SDG 3**: Good Health and Well-being
+- **SDG 8**: Decent Work and Economic Growth
+
+## If you need support
+
+In Malaysia, you can call Befrienders Kuala Lumpur at any time on **03-7627 2929**. It is free and confidential.

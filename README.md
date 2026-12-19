@@ -161,8 +161,8 @@ The submitted slide deck is over GitHub's 100 MB file limit, so it is not here.
   <tr>
     <td align="center" width="25%"><img src="docs/readme/harry.png" width="140" alt="Harry"><br><b><a href="https://github.com/hafizmnazman">Harry</a></b><br><sub>Data Engineer</sub></td>
     <td align="center" width="25%"><img src="docs/readme/azim.png" width="140" alt="Azim"><br><b><a href="https://github.com/Azimlearning">Azim</a></b><br><sub>Data Scientist</sub></td>
-    <td align="center" width="25%"><img src="docs/readme/farah.png" width="140" alt="Farah"><br><b>Farah</b><br><sub>Front End Developer</sub></td>
-    <td align="center" width="25%"><img src="docs/readme/khaidhir.png" width="140" alt="Khaidhir"><br><b>Khaidhir</b><br><sub>Backend Developer</sub></td>
+    <td align="center" width="25%"><img src="docs/readme/farah.png" width="140" alt="Farah"><br><b><a href="https://github.com/farahjayy">Farah</a></b><br><sub>Front End Developer</sub></td>
+    <td align="center" width="25%"><img src="docs/readme/khaidhir.png" width="140" alt="Khaidhir"><br><b><a href="https://github.com/Aidirrr">Khaidhir</a></b><br><sub>Backend Developer</sub></td>
   </tr>
 </table>
 
